@@ -1,511 +1,114 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+
+<html dir="rtl" lang="ar">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>أصل البرجر — تبوك | برجر لحم طازج مشوي على اللهب وبوكسات الشواء - تبوك</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    :root {
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>أصل البرجر | تبوك</title>
+
+
+
+
+<style>:root {
       --bg: #0f0c0a;
       --card: #1b1612;
       --primary: #ef4444;
       --accent: #f59e0b;
       --text: #ffffff;
       --border: rgba(245,158,11,0.24);
-    }
-    * { box-sizing: border-box; scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: 'Cairo', 'Tajawal', sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      overflow-x: hidden;
-    }
-    .glass-nav {
-      background: rgba(12, 12, 16, 0.72);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border-bottom: 1px solid var(--border);
-    }
-    .gradient-text {
-      background: linear-gradient(135deg, var(--primary), var(--accent));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .active-cat {
-      background: linear-gradient(135deg, var(--primary), var(--accent));
-      color: var(--bg) !important;
-      border-color: transparent !important;
-      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
-    }
-    .reveal-card {
-      opacity: 0;
-      transform: translateY(28px);
-      transition: all 0.75s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .reveal-card.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    @keyframes floatSlow {
-      0%, 100% { transform: translateY(0px) rotate(0deg); }
-      50% { transform: translateY(-12px) rotate(1.2deg); }
-    }
-    .float-anim {
-      animation: floatSlow 6s ease-in-out infinite;
-    }
-    @keyframes pulseGlow {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(255,255,255,0.18); }
-      50% { box-shadow: 0 0 32px 6px rgba(255,255,255,0.08); }
-    }
-    .glow-btn {
-      animation: pulseGlow 3.5s infinite;
-    }
-  </style>
-</head>
+    }</style>
+<link href="assets/fonts.css" rel="stylesheet"/><link href="assets/tailwind.css" rel="stylesheet"/><link href="assets/enhancements.css" rel="stylesheet"/><meta content="تصفّح البرجر والوجبات والإضافات، واجمع اختياراتك في رسالة واحدة. أكّد القائمة الحالية والسعر وطريقة الاستلام مع فرع تبوك." name="description"/><meta content="noindex, nofollow" name="robots"/><meta content="#0f0c0a" name="theme-color"/></head>
 <body>
+<!-- Ambient Live Canvas (Remotion-Inspired 60fps Particle Motion) -->
 
-  <!-- Ambient Live Canvas (Remotion-Inspired 60fps Particle Motion) -->
-  <canvas id="ambientCanvas" class="fixed inset-0 pointer-events-none z-0 opacity-60"></canvas>
+<!-- Navigation -->
+<a class="skip-link" href="#services">تجاوز إلى المحتوى</a><header class="site-header"><div class="header-inner"><a class="brand" href="#top"><span aria-hidden="true" class="brand-mark">أ</span><div><div class="brand-name">أصل البرجر — تبوك</div><div class="brand-sub">فرع تبوك</div></div></a><nav aria-label="التنقل الرئيسي" class="site-nav" id="siteNav"><a href="#services">الخدمات والمنتجات</a><a href="#packages">الباقات</a><a href="#reviews">أسئلة شائعة</a><a href="#location">التواصل</a></nav><div class="header-actions"><button aria-label="فتح قائمة الاستفسار" class="cart-button" onclick="toggleCart(true)" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M5 8h14l1 12H4L5 8Z"></path><path d="M8 8V6a4 4 0 0 1 8 0v2"></path></svg><span class="cart-label">قائمة الاستفسار</span><span class="count" id="cartCount">0</span></button><button aria-controls="siteNav" aria-expanded="false" aria-label="فتح قائمة التنقل" class="icon-button menu-button" id="menuToggle" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></button></div></div></header><main id="mainContent"><section class="relative z-10 pt-32 pb-20 md:pt-40 md:pb-28 px-4 sm:px-6 hero-section" id="top">
+<div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 space-y-6 hero-copy"><div class="hero-badge">فرع تبوك</div><h1>اختر البرجر، وكمل طلبك على ذوقك</h1><p class="muted">تصفّح البرجر والوجبات والإضافات، واجمع اختياراتك في رسالة واحدة. أكّد القائمة الحالية والسعر وطريقة الاستلام مع فرع تبوك.</p><div class="hero-actions"><a class="button button-primary" href="#services">تصفّح الخيارات</a><a class="button" href="https://wa.me/966531146681" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M20 11.6a8 8 0 0 1-11.7 7.1L4 20l1.3-4.2A8 8 0 1 1 20 11.6Z"></path><path d="M9 7.5c-.7 0-1.2.6-1.2 1.4 0 2.5 3.9 6.2 6.5 6.2.9 0 1.5-.7 1.5-1.4l-2-1-1 1c-1.2-.5-2.6-1.9-3.1-3.1l.9-.9Z"></path></svg>تواصل عبر واتساب</a></div><div class="hero-details"><span>تبوك — راجع الفروع عبر القنوات الرسمية</span><span>تأكد من الأسعار والمواعيد عند التواصل</span></div></div>
+<div class="lg:col-span-5">
+<div class="relative rounded-[2rem] overflow-hidden p-3 float-anim hero-photo" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);box-shadow:0 30px 70px rgba(0,0,0,0.45);">
+<img alt="صورة توضيحية للنشاط" class="w-full h-[420px] object-cover rounded-[1.5rem]" fetchpriority="high" height="700" loading="eager" src="assets/80f3fae3df2548.jpg" width="900"/>
+<div class="photo-caption"><strong>أصل البرجر</strong><span class="muted">صورة توضيحية ضمن تصور الموقع</span></div>
+</div>
+</div>
+</div>
+</section><section class="relative z-10 py-10 px-4 sm:px-6">
+<div class="max-w-7xl mx-auto rounded-3xl p-8 md:p-10 flex flex-col md:flex-row items-center justify-between gap-6" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);">
+<div class="max-w-3xl">
+<div class="text-xs font-extrabold uppercase tracking-wider mb-2" style="color:#f59e0b;">قبل التواصل</div>
+<p class="text-base md:text-lg leading-relaxed opacity-90">استعرض الخيارات، واجمع ما يناسبك في قائمة واحدة. يمكنك مراجعة التفاصيل ثم الاستفسار من النشاط عن السعر والتوفر.</p>
+</div>
+<a class="shrink-0 px-6 py-3.5 rounded-2xl font-extrabold text-sm" href="#location" style="border:1px solid #f59e0b;color:#f59e0b;">معلومات التواصل</a>
+</div>
+</section><section class="relative z-10 py-20 px-4 sm:px-6" id="services">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+<div>
+<span class="text-xs font-extrabold tracking-wider" style="color:#f59e0b;">قائمة الخدمات والمنتجات</span>
+<h2 class="text-3xl sm:text-4xl font-black mt-1">تصفّح الخيارات وحدد ما يناسبك</h2>
+</div>
+<div class="flex flex-wrap gap-2" id="catBar">
+<button aria-pressed="true" class="cat-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all duration-300 active-cat" onclick="filterItems('all', this)" style="border:1px solid rgba(245,158,11,0.24);" type="button">الكل</button><button aria-pressed="false" class="cat-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all duration-300" onclick="filterItems('burgers', this)" style="border:1px solid rgba(245,158,11,0.24);" type="button">برجر لحم ودجاج</button><button aria-pressed="false" class="cat-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all duration-300" onclick="filterItems('sides', this)" style="border:1px solid rgba(245,158,11,0.24);" type="button">مقبلات وبطاطس</button><button aria-pressed="false" class="cat-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all duration-300" onclick="filterItems('boxes', this)" style="border:1px solid rgba(245,158,11,0.24);" type="button">بوكسات الطلعات</button>
+</div>
+</div>
+<p class="catalog-note">هذه نسخة عرض أولية. الأصناف والباقات والأسعار أدناه تحتاج اعتماد النشاط؛ يُرجى تأكيدها قبل الطلب.</p><div class="catalog-search"><label for="catalogSearch">ابحث في الخيارات</label><input autocomplete="off" id="catalogSearch" placeholder="اسم الخدمة أو المنتج" type="search"/><span aria-live="polite" class="catalog-count" id="catalogCount"></span></div><div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="itemsGrid"><article class="catalog-card" data-item-id="1"><img alt="صورة توضيحية — أصل البرجر الكلاسيك (دبل)" decoding="async" height="460" loading="lazy" src="assets/4fccf7b590a969.jpg" width="700"/><div class="item-body"><h3>أصل البرجر الكلاسيك (دبل)</h3><p>شريحتين لحم طازج مشوي، جبن شيدر معتق، خس، وصوص أصل الخاص في خبز بريوش محمص بالزبدة.</p></div><div class="item-footer"><div class="item-price">32 <small>ر.س</small></div><button class="button button-primary" onclick="addToCart(1)" type="button">أضف للاستفسار</button></div></article><article class="catalog-card" data-item-id="2"><img alt="صورة توضيحية — سموكي ترافل برجر" decoding="async" height="460" loading="lazy" src="assets/5982236e5238aa.jpg" width="700"/><div class="item-body"><h3>سموكي ترافل برجر</h3><p>لحم طازج مع بصل مكرمل، جبن سويسري، وصوص الكمأة الفاخر.</p></div><div class="item-footer"><div class="item-price">36 <small>ر.س</small></div><button class="button button-primary" onclick="addToCart(2)" type="button">أضف للاستفسار</button></div></article><article class="catalog-card" data-item-id="3"><img alt="صورة توضيحية — كريسبي تشيكن ميبل" decoding="async" height="460" loading="lazy" src="assets/fb9fcc48aae12f.jpg" width="700"/><div class="item-body"><h3>كريسبي تشيكن ميبل</h3><p>صدر دجاج مقرمش متبل 24 ساعة مع صوص القيقب الحار وسلطة كولسلو.</p></div><div class="item-footer"><div class="item-price">28 <small>ر.س</small></div><button class="button button-primary" onclick="addToCart(3)" type="button">أضف للاستفسار</button></div></article><article class="catalog-card" data-item-id="4"><img alt="صورة توضيحية — بطاطس أصل باللحم المفروم والجبن" decoding="async" height="460" loading="lazy" src="assets/4c53c80c027c8f.jpg" width="700"/><div class="item-body"><h3>بطاطس أصل باللحم المفروم والجبن</h3><p>بطاطس مقرمشة مغطاة بلحم مشوي متبل وجبن شيدر ساخن وهالبينو.</p></div><div class="item-footer"><div class="item-price">22 <small>ر.س</small></div><button class="button button-primary" onclick="addToCart(4)" type="button">أضف للاستفسار</button></div></article><article class="catalog-card" data-item-id="5"><img alt="صورة توضيحية — بوكس الشواء الجاهز (8 برجر)" decoding="async" height="460" loading="lazy" src="assets/de390caa153232.jpg" width="700"/><div class="item-body"><h3>بوكس الشواء الجاهز (8 برجر)</h3><p>8 شرائح لحم طازج متبل + 8 خبز بريوش + جبن + صوصات + قفازات شواء.</p></div><div class="item-footer"><div class="item-price">135 <small>ر.س</small></div><button class="button button-primary" onclick="addToCart(5)" type="button">أضف للاستفسار</button></div></article><article class="catalog-card" data-item-id="6"><img alt="صورة توضيحية — ديناميت شرمب مقرمش" decoding="async" height="460" loading="lazy" src="assets/f4ad7a23a2c272.jpg" width="700"/><div class="item-body"><h3>ديناميت شرمب مقرمش</h3><p>روبيان مقرمش مغطى بصوص الديناميت الكريمي وبصل أخضر.</p></div><div class="item-footer"><div class="item-price">29 <small>ر.س</small></div><button class="button button-primary" onclick="addToCart(6)" type="button">أضف للاستفسار</button></div></article><p class="empty-results" hidden="" id="emptyResults">لا توجد نتائج مطابقة. جرّب كلمة أخرى أو اختر «الكل».</p></div>
+</div>
+</section><section class="relative z-10 py-20 px-4 sm:px-6" id="packages">
+<div class="max-w-7xl mx-auto">
+<div class="text-center max-w-2xl mx-auto mb-14">
+<span class="text-xs font-extrabold tracking-wider" style="color:#f59e0b;">الباقات</span>
+<h2 class="text-3xl sm:text-4xl font-black mt-1">خيارات مجمّعة لطلبك</h2>
+<p class="text-sm opacity-75 mt-2">أضف الباقة إلى قائمة الاستفسار، ثم تأكد من تفاصيلها والسعر الحالي مع النشاط.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-7">
+<div class="relative rounded-3xl p-7 transition-all duration-500 hover:-translate-y-2 reveal-card" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);box-shadow:0 20px 50px rgba(0,0,0,0.35);">
+<div class="text-xs font-bold uppercase tracking-wider mb-2" style="color:#f59e0b;">باقة مقترحة</div>
+<h3 class="text-2xl font-extrabold mb-3">كومبو أصل الفاخر</h3>
+<div class="flex items-baseline gap-1 mb-5">
+<span class="text-4xl font-black" style="color:#ef4444;">39</span>
+<span class="text-sm opacity-75">ر.س</span>
+</div>
+<ul class="space-y-3 mb-7 opacity-90"><li class="flex items-center gap-2 text-sm"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg> أصل البرجر الكلاسيك</li><li class="flex items-center gap-2 text-sm"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg> بطاطس مقرمشة متبلة</li><li class="flex items-center gap-2 text-sm"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg> مشروب غازي بارد + صوص إضافي</li></ul>
+<button class="w-full py-3.5 rounded-2xl font-extrabold text-sm transition-all duration-300 hover:opacity-90 cursor-pointer" onclick="quickOrderPackage('كومبو أصل الفاخر', 39)" style="background:linear-gradient(135deg,#ef4444,#f59e0b);color:#0f0c0a;" type="button">أضف الباقة للاستفسار</button>
+</div>
+<div class="relative rounded-3xl p-7 transition-all duration-500 hover:-translate-y-2 reveal-card" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);box-shadow:0 20px 50px rgba(0,0,0,0.35);">
 
-  <!-- Navigation -->
-  <header class="fixed top-0 inset-x-0 z-50 glass-nav">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
-      <a href="#top" class="flex items-center gap-3">
-        <div class="w-11 h-11 rounded-2xl flex items-center justify-center font-black text-xl shadow-lg" style="background:linear-gradient(135deg,#ef4444,#f59e0b);color:#0f0c0a;">
-          أ
-        </div>
-        <div>
-          <div class="font-black text-lg leading-tight">أصل البرجر — تبوك</div>
-          <div class="text-[11px] opacity-70 tracking-wider">ASL AL-BURGER TABUK • تبوك</div>
-        </div>
-      </a>
+<div class="text-xs font-bold uppercase tracking-wider mb-2" style="color:#f59e0b;">باقة مقترحة</div>
+<h3 class="text-2xl font-extrabold mb-3">بوكس الشلة (4 وجبات)</h3>
+<div class="flex items-baseline gap-1 mb-5">
+<span class="text-4xl font-black" style="color:#ef4444;">129</span>
+<span class="text-sm opacity-75">ر.س</span>
+</div>
+<ul class="space-y-3 mb-7 opacity-90"><li class="flex items-center gap-2 text-sm"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg> 4 برجر لحم أو دجاج حسب اختيارك</li><li class="flex items-center gap-2 text-sm"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg> 2 بطاطس كبير بالجبن</li><li class="flex items-center gap-2 text-sm"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg> 4 مشروبات غازية + 4 صوصات</li><li class="flex items-center gap-2 text-sm"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg> توصيل مجاني داخل تبوك</li></ul>
+<button class="w-full py-3.5 rounded-2xl font-extrabold text-sm transition-all duration-300 hover:opacity-90 cursor-pointer" onclick="quickOrderPackage('بوكس الشلة (4 وجبات)', 129)" style="background:linear-gradient(135deg,#ef4444,#f59e0b);color:#0f0c0a;" type="button">أضف الباقة للاستفسار</button>
+</div>
+<div class="relative rounded-3xl p-7 transition-all duration-500 hover:-translate-y-2 reveal-card" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);box-shadow:0 20px 50px rgba(0,0,0,0.35);">
+<div class="text-xs font-bold uppercase tracking-wider mb-2" style="color:#f59e0b;">باقة مقترحة</div>
+<h3 class="text-2xl font-extrabold mb-3">بوكس كشتة تبوك (12 برجر)</h3>
+<div class="flex items-baseline gap-1 mb-5">
+<span class="text-4xl font-black" style="color:#ef4444;">195</span>
+<span class="text-sm opacity-75">ر.س</span>
+</div>
+<ul class="space-y-3 mb-7 opacity-90"><li class="flex items-center gap-2 text-sm"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg> 12 قطعة لحم طازج جاهزة للشواء</li><li class="flex items-center gap-2 text-sm"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg> خبز بريوش طازج + شرائح جبن</li><li class="flex items-center gap-2 text-sm"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg> عبوة صوص أصل الكبيرة</li><li class="flex items-center gap-2 text-sm"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg> حافظة تبريد مجانية</li></ul>
+<button class="w-full py-3.5 rounded-2xl font-extrabold text-sm transition-all duration-300 hover:opacity-90 cursor-pointer" onclick="quickOrderPackage('بوكس كشتة تبوك (12 برجر)', 195)" style="background:linear-gradient(135deg,#ef4444,#f59e0b);color:#0f0c0a;" type="button">أضف الباقة للاستفسار</button>
+</div>
+</div>
+</div>
+</section><section class="relative z-10 py-20 px-4 sm:px-6" id="reviews"><div class="faq"><h2>قبل الطلب أو الزيارة</h2><details><summary>كيف أجهّز استفساري؟</summary><p>أضف الخيارات التي تهمك، ثم افتح قائمة الاستفسار. عدّل الكميات وأضف التفاصيل، وراجع الرسالة قبل التواصل.</p></details><details><summary>هل الإضافة تعني تأكيد الطلب أو الحجز؟</summary><p>الإضافة تجهّز قائمة استفسار فقط. تأكيد الطلب والسعر والموعد يكون مباشرة مع النشاط، ولا تُحصّل أي مبالغ من خلال هذه الصفحة.</p></details><details><summary>هل الصور والأسعار معتمدة؟</summary><p>الصور توضيحية، والمحتوى والأسعار جزء من تصور أولي للموقع. ارجع إلى النشاط لتأكيد الأصناف والخدمات والأسعار الحالية.</p></details></div></section></main>
+<!-- Hero Section -->
 
-      <nav class="hidden md:flex items-center gap-8 text-sm font-bold">
-        <a href="#services" class="hover:opacity-100 opacity-80 transition">الخدمات والمنتجات</a>
-        <a href="#packages" class="hover:opacity-100 opacity-80 transition">الباقات والعروض</a>
-        <a href="#reviews" class="hover:opacity-100 opacity-80 transition">آراء العملاء</a>
-        <a href="#location" class="hover:opacity-100 opacity-80 transition">الموقع وساعات العمل</a>
-      </nav>
+<!-- About Banner -->
 
-      <div class="flex items-center gap-3">
-        <button onclick="toggleCart()" class="relative px-4 py-2.5 rounded-2xl font-bold text-sm flex items-center gap-2 transition cursor-pointer" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);">
-          <span>سلة الطلب</span>
-          <span id="cartCount" class="w-6 h-6 rounded-full text-xs font-black flex items-center justify-center" style="background:#f59e0b;color:#0f0c0a;">0</span>
-        </button>
-      </div>
-    </div>
-  </header>
+<!-- Services / Catalog -->
 
-  <!-- Hero Section -->
-  <section id="top" class="relative z-10 pt-32 pb-20 md:pt-40 md:pb-28 px-4 sm:px-6">
-    <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
-      <div class="lg:col-span-7 space-y-6">
-        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-extrabold" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);color:#f59e0b;">
-          <span>★ 4.7 على قوقل ماب</span>
-          <span>•</span>
-          <span>مطعم برجر ومشويات</span>
-        </div>
+<!-- Packages -->
 
-        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.18]">
-          لحم طازج 100% <span class='gradient-text'>مشوي على اللهب</span> وخبز بريوش ذهبي
-        </h1>
+<!-- Reviews -->
 
-        <p class="text-base sm:text-lg opacity-80 leading-relaxed max-w-2xl">
-          نحضّر شرائح اللحم الطازجة يومياً بدون أي تجميد، مع صوص أصل البرجر السري وبوكسات الشواء الجاهزة لطلعات البر والجمعات في تبوك.
-        </p>
+<!-- Location & Footer -->
+<footer class="relative z-10 px-4 sm:px-6 py-14" id="location" style="background:var(--card);border-top:1px solid var(--border)"><div class="contact-grid"><div><h2>أصل البرجر — تبوك</h2><p>تصفّح البرجر والوجبات والإضافات، واجمع اختياراتك في رسالة واحدة. أكّد القائمة الحالية والسعر وطريقة الاستلام مع فرع تبوك.</p></div><div><h2>الزيارة والتواصل</h2><p>تبوك — راجع الفروع عبر القنوات الرسمية</p><p><a href="tel:+966531146681"><bdi>0531146681</bdi></a></p><p class="contact-note">تأكد من المواعيد قبل الزيارة.</p><div class="contact-links"><a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=%D8%A3%D8%B5%D9%84%20%D8%A7%D9%84%D8%A8%D8%B1%D8%AC%D8%B1%20%D8%AA%D8%A8%D9%88%D9%83" rel="noopener" target="_blank">الموقع على الخرائط</a><a class="button" href="https://linktr.ee/tbo.delivery" rel="noopener" target="_blank">حسابات النشاط</a><a class="button" href="https://linktr.ee/tbo.delivery" rel="noopener" target="_blank">مصدر بيانات التواصل</a></div></div><div><h2>جهّز استفسارك</h2><p>اجمع اختياراتك وتفاصيلك قبل التواصل مع النشاط.</p><div class="contact-links"><a class="button button-primary" href="https://wa.me/966531146681" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M20 11.6a8 8 0 0 1-11.7 7.1L4 20l1.3-4.2A8 8 0 1 1 20 11.6Z"></path><path d="M9 7.5c-.7 0-1.2.6-1.2 1.4 0 2.5 3.9 6.2 6.5 6.2.9 0 1.5-.7 1.5-1.4l-2-1-1 1c-1.2-.5-2.6-1.9-3.1-3.1l.9-.9Z"></path></svg>تواصل عبر واتساب</a></div><p class="contact-note">رقم واتساب مطابق للمصدر المنشور.</p></div></div><div class="preview-notice">تصور موقع غير رسمي، ولم يُعتمد من النشاط. الصور توضيحية، والخدمات والأسعار تخضع للتأكيد. تُجهّز رسالتك داخل متصفحك، ولا تصل إلى النشاط إلا عند إرسالها بنفسك عبر وسيلة التواصل.</div></footer>
+<!-- Slide-over Cart / Booking Drawer -->
+<dialog aria-labelledby="cartTitle" class="cart-dialog" id="cartDrawer"><div class="drawer-inner"><div class="drawer-top"><h2 id="cartTitle">قائمة الاستفسار</h2><button aria-label="إغلاق قائمة الاستفسار" class="icon-button" id="closeCart" onclick="toggleCart(false)" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"></path></svg></button></div><div aria-live="polite" class="cart-items" id="cartItemsList"></div><label class="form-field" for="custName"><span>الاسم (اختياري)</span><input autocomplete="name" id="custName" maxlength="100" placeholder="اكتب اسمك"/></label><label class="form-field" for="custDistrict"><span>تفاصيل الزيارة أو الاستلام (اختياري)</span><input id="custDistrict" maxlength="180" placeholder="اليوم والوقت أو الفرع الذي تفضله"/></label><label class="form-field" for="custNotes"><span>ملاحظات إضافية</span><textarea id="custNotes" maxlength="1500" placeholder="أي تفاصيل ترغب بالاستفسار عنها"></textarea></label><div class="cart-summary"><div class="cart-total"><span>مجموع الأسعار المعروضة</span><span><span id="cartTotal">0</span> ر.س</span></div><p class="contact-note">أسعار التصور غير معتمدة. هذا استفسار وليس طلبًا أو حجزًا مؤكدًا.</p><p class="status" id="formStatus" role="status"></p><button class="button button-primary" id="prepareRequest" onclick="prepareRequest()" type="button">راجع رسالة الاستفسار</button><div class="request-preview" hidden="" id="requestPreview"><label for="messagePreview">نص رسالتك</label><textarea id="messagePreview" readonly=""></textarea><a class="button button-primary" href="https://wa.me/966531146681" id="openWhatsApp" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M20 11.6a8 8 0 0 1-11.7 7.1L4 20l1.3-4.2A8 8 0 1 1 20 11.6Z"></path><path d="M9 7.5c-.7 0-1.2.6-1.2 1.4 0 2.5 3.9 6.2 6.5 6.2.9 0 1.5-.7 1.5-1.4l-2-1-1 1c-1.2-.5-2.6-1.9-3.1-3.1l.9-.9Z"></path></svg>افتح الرسالة في واتساب</a><button class="button" id="copyRequest" onclick="copyRequest()" type="button">نسخ الرسالة</button><p class="status" id="copyStatus" role="status"></p></div></div></div></dialog>
 
-        <div class="flex flex-wrap items-center gap-4 pt-2">
-          <a href="#services" class="px-8 py-4 rounded-2xl font-black text-base transition-transform hover:scale-105 glow-btn" style="background:linear-gradient(135deg,#ef4444,#f59e0b);color:#0f0c0a;">
-            اطلب من المنيو مباشرة
-          </a>
-          <a href="https://wa.me/966565698500?text=أصل البرجر — تبوك" target="_blank" rel="noopener" class="px-7 py-4 rounded-2xl font-bold text-base transition hover:opacity-90" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);">
-            تواصل مباشر واتساب (056 569 8500)
-          </a>
-        </div>
-
-        <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-6">
-          <div class="p-5 rounded-2xl text-center" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);">
-            <div class="text-2xl md:text-3xl font-black mb-1" style="color:#f59e0b;">100%</div>
-            <div class="text-xs md:text-sm opacity-75">لحم طازج يومياً</div>
-        </div><div class="p-5 rounded-2xl text-center" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);">
-            <div class="text-2xl md:text-3xl font-black mb-1" style="color:#f59e0b;">25 د</div>
-            <div class="text-xs md:text-sm opacity-75">متوسط التوصيل</div>
-        </div><div class="p-5 rounded-2xl text-center" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);">
-            <div class="text-2xl md:text-3xl font-black mb-1" style="color:#f59e0b;">خصم 15%</div>
-            <div class="text-xs md:text-sm opacity-75">للطلب المباشر عبر الموقع</div>
-        </div>
-        </div>
-      </div>
-
-      <div class="lg:col-span-5">
-        <div class="relative rounded-[2rem] overflow-hidden p-3 float-anim" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);box-shadow:0 30px 70px rgba(0,0,0,0.45);">
-          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80" alt="أصل البرجر — تبوك" class="w-full h-[420px] object-cover rounded-[1.5rem]" loading="eager" />
-          <div class="p-5 flex items-center justify-between">
-            <div>
-              <div class="text-xs opacity-65">الفرع الرئيسي - تبوك</div>
-              <div class="font-extrabold text-sm mt-0.5">مروج الأمير — شارع الأمير ممدوح</div>
-            </div>
-            <span class="px-3 py-1.5 rounded-xl text-xs font-extrabold" style="background:rgba(34,197,94,0.16);color:#4ade80;">
-              مفتوح اليوم • 1:00 م – 3:00 ص
-            </span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- About Banner -->
-  <section class="relative z-10 py-10 px-4 sm:px-6">
-    <div class="max-w-7xl mx-auto rounded-3xl p-8 md:p-10 flex flex-col md:flex-row items-center justify-between gap-6" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);">
-      <div class="max-w-3xl">
-        <div class="text-xs font-extrabold uppercase tracking-wider mb-2" style="color:#f59e0b;">لماذا يختارنا أهالي تبوك؟</div>
-        <p class="text-base md:text-lg leading-relaxed opacity-90">أصل البرجر في مروج الأمير بتبوك يقدم تجربة البرجر الكلاسيكي والمدخن بجودة لحم بلدي طازج وأسعار مباشرة أقل من تطبيقات التوصيل.</p>
-      </div>
-      <a href="#location" class="shrink-0 px-6 py-3.5 rounded-2xl font-extrabold text-sm" style="border:1px solid #f59e0b;color:#f59e0b;">
-        عرض الموقع على الخريطة
-      </a>
-    </div>
-  </section>
-
-  <!-- Services / Catalog -->
-  <section id="services" class="relative z-10 py-20 px-4 sm:px-6">
-    <div class="max-w-7xl mx-auto">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
-        <div>
-          <span class="text-xs font-extrabold tracking-wider" style="color:#f59e0b;">قائمة الخدمات والمنتجات</span>
-          <h2 class="text-3xl sm:text-4xl font-black mt-1">اختر ما يناسبك وأضفه لسلة الطلب</h2>
-        </div>
-        <div class="flex flex-wrap gap-2" id="catBar">
-          <button onclick="filterItems('all', this)" class="cat-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all duration-300 active-cat" style="border:1px solid rgba(245,158,11,0.24);">الكل</button><button onclick="filterItems('burgers', this)" class="cat-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all duration-300 " style="border:1px solid rgba(245,158,11,0.24);">برجر لحم ودجاج</button><button onclick="filterItems('sides', this)" class="cat-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all duration-300 " style="border:1px solid rgba(245,158,11,0.24);">مقبلات وبطاطس</button><button onclick="filterItems('boxes', this)" class="cat-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all duration-300 " style="border:1px solid rgba(245,158,11,0.24);">بوكسات الطلعات</button>
-        </div>
-      </div>
-
-      <div id="itemsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
-    </div>
-  </section>
-
-  <!-- Packages -->
-  <section id="packages" class="relative z-10 py-20 px-4 sm:px-6">
-    <div class="max-w-7xl mx-auto">
-      <div class="text-center max-w-2xl mx-auto mb-14">
-        <span class="text-xs font-extrabold tracking-wider" style="color:#f59e0b;">باقات حصرية</span>
-        <h2 class="text-3xl sm:text-4xl font-black mt-1">باقات مصممة بعناية وتوفير أعلى</h2>
-        <p class="text-sm opacity-75 mt-2">اطلب الباقة مباشرة عبر واتساب بدون أي رسوم إضافية أو عمولات تطبيقات</p>
-      </div>
-      <div class="grid md:grid-cols-3 gap-7">
-        
-        <div class="relative rounded-3xl p-7 transition-all duration-500 hover:-translate-y-2 reveal-card" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);box-shadow:0 20px 50px rgba(0,0,0,0.35);">
-            
-            <div class="text-xs font-bold uppercase tracking-wider mb-2" style="color:#f59e0b;">وجبة فردية</div>
-            <h3 class="text-2xl font-extrabold mb-3">كومبو أصل الفاخر</h3>
-            <div class="flex items-baseline gap-1 mb-5">
-                <span class="text-4xl font-black" style="color:#ef4444;">39</span>
-                <span class="text-sm opacity-75">ر.س</span>
-            </div>
-            <ul class="space-y-3 mb-7 opacity-90"><li class="flex items-center gap-2 text-sm"><span style="color:#f59e0b;">✦</span> أصل البرجر الكلاسيك</li><li class="flex items-center gap-2 text-sm"><span style="color:#f59e0b;">✦</span> بطاطس مقرمشة متبلة</li><li class="flex items-center gap-2 text-sm"><span style="color:#f59e0b;">✦</span> مشروب غازي بارد + صوص إضافي</li></ul>
-            <button onclick="quickOrderPackage('كومبو أصل الفاخر', 39)" class="w-full py-3.5 rounded-2xl font-extrabold text-sm transition-all duration-300 hover:opacity-90 cursor-pointer" style="background:linear-gradient(135deg,#ef4444,#f59e0b);color:#0f0c0a;">
-                احجز الباقة عبر واتساب
-            </button>
-        </div>
-        
-        <div class="relative rounded-3xl p-7 transition-all duration-500 hover:-translate-y-2 reveal-card" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);box-shadow:0 20px 50px rgba(0,0,0,0.35);">
-            <span class="absolute -top-3 left-6 px-3 py-1 rounded-full text-xs font-extrabold" style="background:#f59e0b;color:#0f0c0a;">وفر 35 ر.س</span>
-            <div class="text-xs font-bold uppercase tracking-wider mb-2" style="color:#f59e0b;">الأكثر طلباً</div>
-            <h3 class="text-2xl font-extrabold mb-3">بوكس الشلة (4 وجبات)</h3>
-            <div class="flex items-baseline gap-1 mb-5">
-                <span class="text-4xl font-black" style="color:#ef4444;">129</span>
-                <span class="text-sm opacity-75">ر.س</span>
-            </div>
-            <ul class="space-y-3 mb-7 opacity-90"><li class="flex items-center gap-2 text-sm"><span style="color:#f59e0b;">✦</span> 4 برجر لحم أو دجاج حسب اختيارك</li><li class="flex items-center gap-2 text-sm"><span style="color:#f59e0b;">✦</span> 2 بطاطس كبير بالجبن</li><li class="flex items-center gap-2 text-sm"><span style="color:#f59e0b;">✦</span> 4 مشروبات غازية + 4 صوصات</li><li class="flex items-center gap-2 text-sm"><span style="color:#f59e0b;">✦</span> توصيل مجاني داخل تبوك</li></ul>
-            <button onclick="quickOrderPackage('بوكس الشلة (4 وجبات)', 129)" class="w-full py-3.5 rounded-2xl font-extrabold text-sm transition-all duration-300 hover:opacity-90 cursor-pointer" style="background:linear-gradient(135deg,#ef4444,#f59e0b);color:#0f0c0a;">
-                احجز الباقة عبر واتساب
-            </button>
-        </div>
-        
-        <div class="relative rounded-3xl p-7 transition-all duration-500 hover:-translate-y-2 reveal-card" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);box-shadow:0 20px 50px rgba(0,0,0,0.35);">
-            
-            <div class="text-xs font-bold uppercase tracking-wider mb-2" style="color:#f59e0b;">طلعات البر</div>
-            <h3 class="text-2xl font-extrabold mb-3">بوكس كشتة تبوك (12 برجر)</h3>
-            <div class="flex items-baseline gap-1 mb-5">
-                <span class="text-4xl font-black" style="color:#ef4444;">195</span>
-                <span class="text-sm opacity-75">ر.س</span>
-            </div>
-            <ul class="space-y-3 mb-7 opacity-90"><li class="flex items-center gap-2 text-sm"><span style="color:#f59e0b;">✦</span> 12 قطعة لحم طازج جاهزة للشواء</li><li class="flex items-center gap-2 text-sm"><span style="color:#f59e0b;">✦</span> خبز بريوش طازج + شرائح جبن</li><li class="flex items-center gap-2 text-sm"><span style="color:#f59e0b;">✦</span> عبوة صوص أصل الكبيرة</li><li class="flex items-center gap-2 text-sm"><span style="color:#f59e0b;">✦</span> حافظة تبريد مجانية</li></ul>
-            <button onclick="quickOrderPackage('بوكس كشتة تبوك (12 برجر)', 195)" class="w-full py-3.5 rounded-2xl font-extrabold text-sm transition-all duration-300 hover:opacity-90 cursor-pointer" style="background:linear-gradient(135deg,#ef4444,#f59e0b);color:#0f0c0a;">
-                احجز الباقة عبر واتساب
-            </button>
-        </div>
-        
-      </div>
-    </div>
-  </section>
-
-  <!-- Reviews -->
-  <section id="reviews" class="relative z-10 py-20 px-4 sm:px-6">
-    <div class="max-w-7xl mx-auto">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
-        <div>
-          <span class="text-xs font-extrabold tracking-wider" style="color:#f59e0b;">تجارب العملاء في تبوك</span>
-          <h2 class="text-3xl font-black mt-1">تقييم 4.7 من 5 على خرائط قوقل</h2>
-        </div>
-        <div class="text-sm opacity-75">آراء من زوار الفرع</div>
-      </div>
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="p-6 rounded-3xl reveal-card" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);">
-            <div class="flex items-center justify-between mb-3">
-                <div class="font-bold text-base">طلال</div>
-                <div class="text-sm" style="color:#f59e0b;">★★★★★</div>
-            </div>
-            <p class="text-sm leading-relaxed opacity-85">"أفضل برجر لحم طازج ذقته في مروج الأمير، اللحم جوسي والخبز طري جداً."</p>
-            <div class="mt-3 text-xs opacity-50">من آراء عملائنا</div>
-        </div><div class="p-6 rounded-3xl reveal-card" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);">
-            <div class="flex items-center justify-between mb-3">
-                <div class="font-bold text-base">يزيد</div>
-                <div class="text-sm" style="color:#f59e0b;">★★★★★</div>
-            </div>
-            <p class="text-sm leading-relaxed opacity-85">"أخذنا بوكس الشواء لطلعة الديسة وكان مرتب ونظيف وكل شيء جاهز."</p>
-            <div class="mt-3 text-xs opacity-50">من آراء عملائنا</div>
-        </div><div class="p-6 rounded-3xl reveal-card" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);">
-            <div class="flex items-center justify-between mb-3">
-                <div class="font-bold text-base">خالد</div>
-                <div class="text-sm" style="color:#f59e0b;">★★★★★</div>
-            </div>
-            <p class="text-sm leading-relaxed opacity-85">"الطلب المباشر أسرع وأرخص من التطبيقات ويوصل ساخن."</p>
-            <div class="mt-3 text-xs opacity-50">من آراء عملائنا</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Location & Footer -->
-  <footer id="location" class="relative z-10 pt-16 pb-12 px-4 sm:px-6 mt-10" style="background:#1b1612;border-top:1px solid rgba(245,158,11,0.24);">
-    <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-10 pb-12" style="border-bottom:1px solid rgba(245,158,11,0.24);">
-      <div>
-        <div class="font-black text-2xl mb-3">أصل البرجر — تبوك</div>
-        <p class="text-sm opacity-75 leading-relaxed">برجر لحم طازج مشوي على اللهب وبوكسات الشواء — نخدم جميع أحياء مدينة تبوك (العليا، المروج، السليمانية، المصيف، الورود، الفيصلية، القادسية).</p>
-      </div>
-      <div>
-        <div class="font-extrabold text-base mb-3" style="color:#f59e0b;">العنوان وساعات العمل</div>
-        <ul class="space-y-2 text-sm opacity-85">
-          <li>📍 تبوك — حي مروج الأمير، شارع الأمير ممدوح</li>
-          <li>🕒 يومياً: 1:00 م – 3:00 ص</li>
-          <li>📞 هاتف / واتساب: <span dir="ltr">056 569 8500</span></li>
-        </ul>
-      </div>
-      <div>
-        <div class="font-extrabold text-base mb-3" style="color:#f59e0b;">اطلب أو احجز الآن</div>
-        <p class="text-sm opacity-75 mb-4">تواصل مباشر مع إدارة الفرع لتأكيد الحجز أو الطلب الفوري.</p>
-        <a href="https://wa.me/966565698500" target="_blank" rel="noopener" class="inline-block px-6 py-3 rounded-2xl font-extrabold text-sm" style="background:linear-gradient(135deg,#ef4444,#f59e0b);color:#0f0c0a;">
-          مراسلة واتساب الفورية
-        </a>
-      </div>
-    </div>
-    <div class="max-w-7xl mx-auto pt-6 flex flex-col sm:flex-row items-center justify-between text-xs opacity-60 gap-2">
-      <div>© 2026 أصل البرجر — تبوك - تبوك. جميع الحقوق محفوظة.</div>
-      <div>تم التصميم والتطوير بمعايير تجربة مستخدم فاخرة</div>
-    </div>
-  </footer>
-
-  <!-- Slide-over Cart / Booking Drawer -->
-  <div id="cartDrawer" class="fixed inset-0 z-50 hidden">
-    <div onclick="toggleCart()" class="absolute inset-0 bg-black/70 backdrop-blur-sm"></div>
-    <div class="absolute top-0 left-0 bottom-0 w-full max-w-md p-6 flex flex-col justify-between overflow-y-auto" style="background:#0f0c0a;border-right:1px solid rgba(245,158,11,0.24);">
-      <div>
-        <div class="flex items-center justify-between pb-4" style="border-bottom:1px solid rgba(245,158,11,0.24);">
-          <h3 class="text-xl font-black">ملخص الطلب / الحجز</h3>
-          <button onclick="toggleCart()" class="w-9 h-9 rounded-xl font-bold cursor-pointer" style="background:#1b1612;">✕</button>
-        </div>
-
-        <div id="cartItemsList" class="py-5 space-y-3"></div>
-
-        <div class="space-y-3 pt-4" style="border-top:1px solid rgba(245,158,11,0.24);">
-          <label class="block text-xs font-bold opacity-80">الاسم الكريم</label>
-          <input id="custName" type="text" placeholder="مثال: عبدالله البلوي" class="w-full px-4 py-3 rounded-xl text-sm outline-none" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);color:#ffffff;" />
-
-          <label class="block text-xs font-bold opacity-80">الحي في تبوك / طريقة الاستلام</label>
-          <select id="custDistrict" class="w-full px-4 py-3 rounded-xl text-sm outline-none" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);color:#ffffff;">
-            <option value="استلام من الفرع">استلام من الفرع (مروج الأمير)</option>
-            <option value="حي العليا">توصيل / خدمة منزلية — حي العليا</option>
-            <option value="حي المروج">توصيل / خدمة منزلية — حي المروج</option>
-            <option value="حي السليمانية">توصيل / خدمة منزلية — حي السليمانية</option>
-            <option value="حي المصيف">توصيل / خدمة منزلية — حي المصيف</option>
-            <option value="حي الورود">توصيل / خدمة منزلية — حي الورود</option>
-            <option value="حي الفيصلية">توصيل / خدمة منزلية — حي الفيصلية</option>
-          </select>
-
-          <label class="block text-xs font-bold opacity-80">ملاحظات إضافية أو الموعد المفضل</label>
-          <input id="custNotes" type="text" placeholder="مثال: الساعة 8 مساءً" class="w-full px-4 py-3 rounded-xl text-sm outline-none" style="background:#1b1612;border:1px solid rgba(245,158,11,0.24);color:#ffffff;" />
-        </div>
-      </div>
-
-      <div class="pt-5 mt-5" style="border-top:1px solid rgba(245,158,11,0.24);">
-        <div class="flex items-center justify-between text-lg font-black mb-4">
-          <span>الإجمالي التقديري</span>
-          <span style="color:#f59e0b;"><span id="cartTotal">0</span> ر.س</span>
-        </div>
-        <button onclick="sendWhatsAppOrder()" class="w-full py-4 rounded-2xl font-black text-base cursor-pointer transition hover:opacity-95" style="background:linear-gradient(135deg,#ef4444,#f59e0b);color:#0f0c0a;">
-          إرسال الطلب عبر واتساب الآن
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    const ITEMS = [{'id': 1, 'cat': 'burgers', 'name': 'أصل البرجر الكلاسيك (دبل)', 'desc': 'شريحتين لحم طازج مشوي، جبن شيدر معتق، خس، وصوص أصل الخاص في خبز بريوش محمص بالزبدة.', 'price': 32, 'tag': 'الأكثر مبيعاً', 'img': 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=700&q=80'}, {'id': 2, 'cat': 'burgers', 'name': 'سموكي ترافل برجر', 'desc': 'لحم طازج مع بصل مكرمل، جبن سويسري، وصوص الكمأة الفاخر.', 'price': 36, 'tag': 'توقيع الشيف', 'img': 'https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=700&q=80'}, {'id': 3, 'cat': 'burgers', 'name': 'كريسبي تشيكن ميبل', 'desc': 'صدر دجاج مقرمش متبل 24 ساعة مع صوص القيقب الحار وسلطة كولسلو.', 'price': 28, 'tag': 'مقرمش', 'img': 'https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=700&q=80'}, {'id': 4, 'cat': 'sides', 'name': 'بطاطس أصل باللحم المفروم والجبن', 'desc': 'بطاطس مقرمشة مغطاة بلحم مشوي متبل وجبن شيدر ساخن وهالبينو.', 'price': 22, 'tag': 'جانبي', 'img': 'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=80'}, {'id': 5, 'cat': 'boxes', 'name': 'بوكس الشواء الجاهز (8 برجر)', 'desc': '8 شرائح لحم طازج متبل + 8 خبز بريوش + جبن + صوصات + قفازات شواء.', 'price': 135, 'tag': 'للكشتات', 'img': 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80'}, {'id': 6, 'cat': 'sides', 'name': 'ديناميت شرمب مقرمش', 'desc': 'روبيان مقرمش مغطى بصوص الديناميت الكريمي وبصل أخضر.', 'price': 29, 'tag': 'مقبلات', 'img': 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80'}];
-    const WHATSAPP_NUMBER = "966565698500";
-    const BRAND_NAME = "أصل البرجر — تبوك";
-    let cart = [];
-
-    function renderItems(filter = 'all') {
-      const grid = document.getElementById('itemsGrid');
-      const list = filter === 'all' ? ITEMS : ITEMS.filter(i => i.cat === filter);
-      grid.innerHTML = list.map(item => `
-        <div class="rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 reveal-card visible" style="background:var(--card);border:1px solid var(--border);">
-          <div>
-            <div class="relative h-52 overflow-hidden">
-              <img src="${item.img}" alt="${item.name}" class="w-full h-full object-cover transition duration-500 hover:scale-105" loading="lazy" />
-              <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-extrabold" style="background:rgba(12,12,16,0.78);color:var(--accent);backdrop-filter:blur(8px);">
-                ${item.tag}
-              </span>
-            </div>
-            <div class="p-5">
-              <h3 class="font-extrabold text-lg mb-1.5">${item.name}</h3>
-              <p class="text-xs opacity-75 leading-relaxed">${item.desc}</p>
-            </div>
-          </div>
-          <div class="px-5 pb-5 pt-2 flex items-center justify-between">
-            <div class="font-black text-xl" style="color:var(--primary);">${item.price} <span class="text-xs font-normal opacity-75">ر.س</span></div>
-            <button onclick="addToCart(${item.id})" class="px-4 py-2.5 rounded-xl font-extrabold text-xs cursor-pointer transition hover:opacity-90" style="background:linear-gradient(135deg,var(--primary),var(--accent));color:var(--bg);">
-              + أضف للطلب
-            </button>
-          </div>
-        </div>
-      `).join('');
-    }
-
-    function filterItems(cat, btn) {
-      document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active-cat'));
-      if (btn) btn.classList.add('active-cat');
-      renderItems(cat);
-    }
-
-    function addToCart(id) {
-      const found = ITEMS.find(i => i.id === id);
-      if (!found) return;
-      const existing = cart.find(c => c.id === id);
-      if (existing) existing.qty += 1;
-      else cart.push({ ...found, qty: 1 });
-      updateCartUI();
-      toggleCart(true);
-    }
-
-    function quickOrderPackage(title, price) {
-      cart.push({ id: Date.now(), name: title, price: price, qty: 1 });
-      updateCartUI();
-      toggleCart(true);
-    }
-
-    function removeFromCart(idx) {
-      cart.splice(idx, 1);
-      updateCartUI();
-    }
-
-    function updateCartUI() {
-      const countEl = document.getElementById('cartCount');
-      const listEl = document.getElementById('cartItemsList');
-      const totalEl = document.getElementById('cartTotal');
-      const totalQty = cart.reduce((s, i) => s + i.qty, 0);
-      const totalPrice = cart.reduce((s, i) => s + (i.price * i.qty), 0);
-      countEl.textContent = totalQty;
-      totalEl.textContent = totalPrice;
-
-      if (cart.length === 0) {
-        listEl.innerHTML = '<div class="text-center py-10 text-sm opacity-60">السلة فارغة حالياً — اختر خدمة أو منتجاً للبدء</div>';
-        return;
-      }
-      listEl.innerHTML = cart.map((item, idx) => `
-        <div class="p-3.5 rounded-2xl flex items-center justify-between gap-3" style="background:var(--card);border:1px solid var(--border);">
-          <div>
-            <div class="font-bold text-sm">${item.name}</div>
-            <div class="text-xs opacity-75">${item.price} ر.س × ${item.qty}</div>
-          </div>
-          <button onclick="removeFromCart(${idx})" class="text-xs px-2.5 py-1 rounded-lg bg-red-500/20 text-red-300 cursor-pointer">حذف</button>
-        </div>
-      `).join('');
-    }
-
-    function toggleCart(forceOpen = null) {
-      const drawer = document.getElementById('cartDrawer');
-      if (forceOpen === true) drawer.classList.remove('hidden');
-      else if (forceOpen === false) drawer.classList.add('hidden');
-      else drawer.classList.toggle('hidden');
-    }
-
-    function sendWhatsAppOrder() {
-      if (cart.length === 0) {
-        alert('يرجى إضافة خدمة أو منتج واحد على الأقل أولاً.');
-        return;
-      }
-      const name = document.getElementById('custName').value.trim() || 'عميل جديد';
-      const district = document.getElementById('custDistrict').value;
-      const notes = document.getElementById('custNotes').value.trim() || 'لا يوجد';
-      const total = cart.reduce((s, i) => s + (i.price * i.qty), 0);
-      const lines = cart.map(i => `• ${i.name} (العدد: ${i.qty}) = ${i.price * i.qty} ر.س`).join('%0A');
-      const msg = `مرحباً ${BRAND_NAME}، أرغب بتأكيد الطلب التالي:%0A%0A${lines}%0A%0A*الإجمالي:* ${total} ر.س%0A*الاسم:* ${name}%0A*الموقع/الخدمة:* ${district}%0A*ملاحظات:* ${notes}`;
-      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, '_blank');
-    }
-
-    // Scroll Reveal Observer
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-    }, { threshold: 0.1 });
-    document.querySelectorAll('.reveal-card').forEach(el => observer.observe(el));
-
-    // Ambient 60fps Particle Canvas
-    const canvas = document.getElementById('ambientCanvas');
-    const ctx = canvas.getContext('2d');
-    let w, h, particles = [];
-    function resize() {
-      w = canvas.width = window.innerWidth;
-      h = canvas.height = window.innerHeight;
-    }
-    window.addEventListener('resize', resize);
-    resize();
-    for (let i = 0; i < 42; i++) {
-      particles.push({
-        x: Math.random() * w,
-        y: Math.random() * h,
-        r: Math.random() * 2.4 + 0.8,
-        vx: (Math.random() - 0.5) * 0.35,
-        vy: -Math.random() * 0.45 - 0.15,
-        alpha: Math.random() * 0.55 + 0.15
-      });
-    }
-    function animateParticles() {
-      ctx.clearRect(0, 0, w, h);
-      particles.forEach(p => {
-        p.x += p.vx;
-        p.y += p.vy;
-        if (p.y < -10) p.y = h + 10;
-        if (p.x < -10) p.x = w + 10;
-        if (p.x > w + 10) p.x = -10;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fillStyle = `#f59e0b`;
-        ctx.globalAlpha = p.alpha;
-        ctx.fill();
-      });
-      requestAnimationFrame(animateParticles);
-    }
-    animateParticles();
-
-    renderItems('all');
-    updateCartUI();
-  </script>
-</body>
+<a aria-label="تواصل مع أصل البرجر عبر واتساب" class="wa-floating" href="https://wa.me/966531146681" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M20 11.6a8 8 0 0 1-11.7 7.1L4 20l1.3-4.2A8 8 0 1 1 20 11.6Z"></path><path d="M9 7.5c-.7 0-1.2.6-1.2 1.4 0 2.5 3.9 6.2 6.5 6.2.9 0 1.5-.7 1.5-1.4l-2-1-1 1c-1.2-.5-2.6-1.9-3.1-3.1l.9-.9Z"></path></svg><span>واتساب</span></a><noscript><p class="no-js">يمكنك تصفح الخيارات وبيانات التواصل. لتجهيز قائمة الاستفسار، فعّل JavaScript في المتصفح.</p></noscript><script defer="" src="assets/data.js"></script><script defer="" src="assets/enhancements.js"></script></body>
 </html>
